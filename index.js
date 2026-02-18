@@ -5,7 +5,7 @@ const weatherDetails = document.querySelector('.weather-details')
 const error404 = document.querySelector('.not-found')
 
 search.addEventListener('click', () => {
-    const APIKey = "ad19f94f8f028d68b0e9be09634e8945"
+    const APIKey = "Your APIKey"
     const city = document.querySelector('.search-box input').value;
 
     if (city == '' )
